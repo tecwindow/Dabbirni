@@ -1,3 +1,57 @@
 <resources>
     <string name="app_name">Dabbirni</string>
+
+    <!-- Categories (raw values mirror the iOS TabCategory keys) -->
+    <string name="category_breakfast">Breakfast</string>
+    <string name="category_lunch">Lunch</string>
+    <string name="category_dinner">Dinner</string>
+
+    <!-- Home -->
+    <string name="restaurants_section">Restaurants</string>
+    <string name="meals_section">Meals</string>
+    <string name="meal_time">Meal time</string>
+    <string name="add">Add</string>
+    <string name="add_restaurant">Add Restaurant</string>
+    <string name="add_standalone_meal">Add Standalone Meal</string>
+    <string name="nothing_here_yet">Nothing here yet</string>
+    <string name="add_restaurants_or_meals_for">Add restaurants or meals for %1$s</string>
+    <string name="spin_all">Spin All</string>
+    <string name="random_pick_hint">Random pick from all %1$s options</string>
+    <string name="double_tap_to_open">Double-tap to open</string>
+    <string name="spin">Spin</string>
+    <string name="delete">Delete</string>
+
+    <!-- Meal counts -->
+    <string name="no_meals">No meals</string>
+    <plurals name="meals_count">
+        <item quantity="one">%d meal</item>
+        <item quantity="other">%d meals</item>
+    </plurals>
+
+    <!-- Restaurant detail -->
+    <string name="add_meal">Add Meal</string>
+    <string name="no_meals_title">No Meals</string>
+    <string name="add_meals_for_in">Add meals for %1$s in %2$s</string>
+    <string name="spin_from">Spin from %1$s</string>
+
+    <!-- Add restaurant / meal forms -->
+    <string name="restaurant_name_section">Restaurant Name</string>
+    <string name="restaurant_name">Restaurant name</string>
+    <string name="restaurant_name_placeholder">e.g. McDonald\'s</string>
+    <string name="meal_name_section">Meal Name</string>
+    <string name="meal_name">Meal name</string>
+    <string name="meal_name_placeholder">e.g. Chicken Burger</string>
+    <string name="restaurant_section">Restaurant</string>
+    <string name="show_in">Show in</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+
+    <!-- Spin overlay -->
+    <string name="picking">Picking…</string>
+    <string name="spinning">Spinning…</string>
+    <string name="today_youre_having">Today you\'re having</string>
+    <string name="done">Done 👍</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="result_announcement">Result: %1$s</string>
+    <string name="meal_from_restaurant">%1$s from %2$s</string>
 </resources>

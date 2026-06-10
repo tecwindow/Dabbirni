@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">دبّرني</string>
+
+    <!-- Categories -->
+    <string name="category_breakfast">فطور</string>
+    <string name="category_lunch">غداء</string>
+    <string name="category_dinner">عشاء</string>
+
+    <!-- Home -->
+    <string name="restaurants_section">المطاعم</string>
+    <string name="meals_section">الأكلات</string>
+    <string name="meal_time">وقت الأكل</string>
+    <string name="add">إضافة</string>
+    <string name="add_restaurant">إضافة مطعم</string>
+    <string name="add_standalone_meal">إضافة أكلة مستقلة</string>
+    <string name="nothing_here_yet">لا يوجد شيء بعد</string>
+    <string name="add_restaurants_or_meals_for">أضف مطاعم أو أكلات لوقت %1$s</string>
+    <string name="spin_all">سحب الكل</string>
+    <string name="random_pick_hint">اختيار عشوائي من كل خيارات %1$s</string>
+    <string name="double_tap_to_open">اضغط مرتين للدخول</string>
+    <string name="spin">سحب</string>
+    <string name="delete">حذف</string>
+
+    <!-- Meal counts -->
+    <string name="no_meals">لا أكلات</string>
+    <plurals name="meals_count">
+        <item quantity="one">أكلة واحدة</item>
+        <item quantity="two">أكلتان</item>
+        <item quantity="few">%d أكلات</item>
+        <item quantity="many">%d أكلة</item>
+        <item quantity="other">%d أكلة</item>
+    </plurals>
+
+    <!-- Restaurant detail -->
+    <string name="add_meal">إضافة أكلة</string>
+    <string name="no_meals_title">لا توجد أكلات</string>
+    <string name="add_meals_for_in">أضف أكلات لـ %1$s في وقت %2$s</string>
+    <string name="spin_from">سحب من %1$s</string>
+
+    <!-- Add restaurant / meal forms -->
+    <string name="restaurant_name_section">اسم المطعم</string>
+    <string name="restaurant_name">اسم المطعم</string>
+    <string name="restaurant_name_placeholder">مثال: ماكدونالدز</string>
+    <string name="meal_name_section">اسم الأكلة</string>
+    <string name="meal_name">اسم الأكلة</string>
+    <string name="meal_name_placeholder">مثال: برغر دجاج</string>
+    <string name="restaurant_section">المطعم</string>
+    <string name="show_in">يظهر في</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+
+    <!-- Spin overlay -->
+    <string name="picking">جاري الاختيار…</string>
+    <string name="spinning">جاري السحب…</string>
+    <string name="today_youre_having">اليوم تأكل</string>
+    <string name="done">تمام 👍</string>
+    <string name="dismiss">إغلاق</string>
+    <string name="result_announcement">النتيجة: %1$s</string>
+    <string name="meal_from_restaurant">%1$s من %2$s</string>
+</resources>
