@@ -21,6 +21,7 @@ compatible and localized in English and Arabic with full RTL support.
 - **Accessibility first** — labels, hints, headings, and spoken announcements for the
   spin start and result.
 - **Localized** — English and Arabic (العربية), RTL-aware.
+- **Light & dark themes** — a branded orange palette that follows the system setting.
 
 ## Architecture
 
