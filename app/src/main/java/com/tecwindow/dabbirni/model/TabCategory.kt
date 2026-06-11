@@ -8,7 +8,7 @@ import com.tecwindow.dabbirni.R
  * key persisted in the database (mirrors the iOS `TabCategory.rawValue`), while
  * [labelRes] resolves to the localized display name shown in the UI.
  */
-enum class TabCategory(val raw: String, @StringRes val labelRes: Int) {
+enum class TabCategory(val raw: String, @param:StringRes val labelRes: Int) {
     BREAKFAST("Breakfast", R.string.category_breakfast),
     LUNCH("Lunch", R.string.category_lunch),
     DINNER("Dinner", R.string.category_dinner);

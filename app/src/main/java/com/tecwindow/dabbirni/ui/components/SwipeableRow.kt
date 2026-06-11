@@ -44,6 +44,8 @@ fun SwipeableRow(
     rowContentDescription: String,
     content: @Composable () -> Unit
 ) {
+
+    @Suppress("DEPRECATION")
     val dismissState = rememberSwipeToDismissBoxState(
         confirmValueChange = { value ->
             when (value) {

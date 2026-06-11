@@ -17,8 +17,13 @@ import com.tecwindow.dabbirni.util.HapticManager
 @Composable
 fun rememberAnnouncer(): (String) -> Unit {
     val view = LocalView.current
-    return remember(view) { { message: String -> view.announceForAccessibility(message) } }
-}
+    return remember(view) { 
+        { message: String -> 
+            @Suppress("DEPRECATION")
+            view.announceForAccessibility(message) 
+        } 
+    }
+} // <-- Added missing closing brace here
 
 /** Builds a [SpinController] wired to haptics, TalkBack announcements, and localized copy. */
 @Composable
