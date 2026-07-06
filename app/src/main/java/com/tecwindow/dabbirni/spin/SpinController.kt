@@ -4,6 +4,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.tecwindow.dabbirni.util.HapticManager
+import com.tecwindow.dabbirni.util.SoundManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -21,6 +22,7 @@ import kotlin.random.Random
  */
 class SpinController(
     private val haptics: HapticManager,
+    private val sound: SoundManager,
     private val announce: (String) -> Unit,
     private val spinningMessage: String,
     private val resultMessage: (String) -> String
@@ -59,6 +61,7 @@ class SpinController(
                 delay((interval * 1000).toLong())
 
                 haptics.tick()
+                sound.tick()
 
                 shuffleText = if (tick < totalTicks - 4) {
                     items.random().displayName
@@ -72,6 +75,7 @@ class SpinController(
             isSpinning = false
             showResult = true
 
+            sound.result()
             haptics.success()
             announce(resultMessage(chosen.displayName))
         }

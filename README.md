@@ -15,7 +15,7 @@ compatible and localized in English and Arabic with full RTL support.
 - **Spin All** — randomly pick from every option in the current meal time.
 - **Spin a restaurant** — narrow the pick to one restaurant's meals (swipe a row, or
   use the TalkBack "Spin" action).
-- **Animated spin** — an easing reel, success haptics, and a confetti celebration.
+- **Animated spin** — an easing reel with tick sounds, success haptics, a result chime, and a confetti celebration.
 - **Swipe actions** — swipe to delete; swipe a restaurant to spin it. The same actions
   are exposed to TalkBack as custom accessibility actions.
 - **Accessibility first** — labels, hints, headings, and spoken announcements for the

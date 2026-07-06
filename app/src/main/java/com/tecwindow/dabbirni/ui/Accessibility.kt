@@ -1,6 +1,7 @@
 package com.tecwindow.dabbirni.ui
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
@@ -8,6 +9,7 @@ import androidx.compose.ui.res.stringResource
 import com.tecwindow.dabbirni.R
 import com.tecwindow.dabbirni.spin.SpinController
 import com.tecwindow.dabbirni.util.HapticManager
+import com.tecwindow.dabbirni.util.SoundManager
 
 /**
  * Returns a function that posts a one-off TalkBack announcement. Used for the
@@ -32,9 +34,14 @@ fun rememberSpinController(): SpinController {
     val announce = rememberAnnouncer()
     val spinningMessage = stringResource(R.string.spinning)
     val resultTemplate = stringResource(R.string.result_announcement)
+    val sound = remember { SoundManager(context) }
+    DisposableEffect(sound) {
+        onDispose { sound.release() }
+    }
     return remember {
         SpinController(
             haptics = HapticManager(context),
+            sound = sound,
             announce = announce,
             spinningMessage = spinningMessage,
             resultMessage = { name -> String.format(resultTemplate, name) }
