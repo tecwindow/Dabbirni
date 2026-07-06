@@ -39,16 +39,19 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    
-    // NEW AGP 9.0+ DSL for Kotlin compiler options
-    kotlin {
-        compilerOptions {
-            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)
-        }
-    }
-    
+
     buildFeatures {
         compose = true
+    }
+}
+
+// AGP 9.0+ built-in Kotlin: compiler options move to the project-level `kotlin`
+// extension (the old `android { kotlinOptions { } }` block is gone). This block
+// must sit OUTSIDE `android { }`. jvmTarget would otherwise default to
+// android.compileOptions.targetCompatibility; set explicitly to be unambiguous.
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)
     }
 }
 
